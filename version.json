@@ -1,6 +1,6 @@
 {
-  "version": "2.1.123",
-  "build": "2.1.123-72b60fe87bafd41f",
+  "version": "2.1.124",
+  "build": "2.1.124-2f5e703173b53ee5",
   "variant": "kullanici",
-  "source_sha256": "1e99f4b32cc5b26f3df6f1b09e9b057e6876dc583b7a20cd2f6c4de75f34432b"
+  "source_sha256": "f63f05fdd2e825762c3e5ecab56e25aac1579f4f27cf905d812eef2bc57a5839"
 }
